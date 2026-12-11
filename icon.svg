@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="110%" r="90%">
+      <stop offset="0" stop-color="#5a1a42"/>
+      <stop offset="1" stop-color="#140d18"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <rect x="96" y="300" width="320" height="18" rx="9" fill="#2b1f34"/>
+  <rect x="236" y="300" width="180" height="18" rx="9" fill="#ff4f8b"/>
+  <circle cx="236" cy="309" r="26" fill="#ff4f8b"/>
+  <circle cx="236" cy="309" r="12" fill="#f5ecf2"/>
+  <text x="256" y="250" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="150" fill="#f5ecf2">N</text>
+</svg>
