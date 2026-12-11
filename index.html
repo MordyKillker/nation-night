@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="ערב ניישן">
 <title>ערב ניישן</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="app-logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,9 +49,12 @@ button{cursor:pointer;border:0;background:none;padding:0}
 
 /* header */
 header.top{position:sticky;top:0;z-index:20;padding:calc(var(--safe-t) + 10px) 16px 10px;display:flex;align-items:center;gap:10px;background:linear-gradient(var(--bg) 70%,transparent)}
-.brand{flex:1;min-width:0}
-.brand b{font-family:var(--display);font-size:30px;line-height:1;font-weight:700;letter-spacing:.5px;display:block}
-.brand small{color:var(--muted);font-size:13px}
+.brand{flex:1;min-width:0;display:flex;align-items:center;gap:10px}
+.logo{flex:none;display:block;background:#fff;border-radius:12px;padding:3px 6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.logo img{display:block;height:46px;width:auto}
+.brand-t{min-width:0}
+.brand b{font-family:var(--display);font-size:26px;line-height:1;font-weight:700;letter-spacing:.5px;display:block}
+.brand small{color:var(--muted);font-size:13px;white-space:nowrap}
 .icon-btn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line)}
 .icon-btn svg{width:22px;height:22px}
 .sos{height:44px;padding:0 14px;border-radius:22px;background:var(--danger);color:#fff;font-weight:800;display:flex;align-items:center;gap:6px;box-shadow:0 0 0 0 rgba(255,75,62,.5);animation:pulse 3s infinite}
@@ -210,7 +213,7 @@ nav.tabs .badge{position:absolute;top:8px;margin-inline-start:22px;min-width:18p
 <div class="env" aria-hidden="true"></div>
 
 <header class="top">
-  <div class="brand"><b>ערב ניישן</b><small id="nightLabel">—</small></div>
+  <div class="brand"><span class="logo"><img src="logo.png" alt="Bachata Nation" width="80" height="48"></span><span class="brand-t"><b>ערב ניישן</b><small id="nightLabel">—</small></span></div>
   <button class="icon-btn" id="btnSettings" aria-label="הגדרות"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
   <button class="sos" id="btnSOS" aria-label="אירוע חריג, עדכון לאלון"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>בלת״ם</button>
 </header>

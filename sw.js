@@ -1,6 +1,6 @@
 // Offline cache. Bump VERSION after every change so phones pick up the new version.
-const VERSION = 'nation-v2';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const VERSION = 'nation-v3';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'app-logo.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
