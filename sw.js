@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION after every change so phones pick up the new version.
-const VERSION = 'nation-v3';
+const VERSION = 'nation-v4';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'app-logo.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -14,9 +14,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  // App page: network first (fresh when online), cache when offline
+  // App page: always fresh from the network when online (bypassing the 10-minute GitHub cache), cached copy when offline
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put('index.html', copy)); return r; })
+    e.respondWith(fetch(req, { cache: 'no-store' }).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put('index.html', copy)); return r; })
       .catch(() => caches.match('index.html')));
     return;
   }
